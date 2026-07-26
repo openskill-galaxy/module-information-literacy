@@ -1,218 +1,772 @@
 [
   {
     "id": "mod-information-literacy-q-1",
-    "slug": "question-course-1-2",
+    "slug": "question-1",
     "type": "single",
-    "stem": "在学习 [信息检索资料整理与研究能力] 的过程里，关于“信息检索资料整理与研究能力 环境依赖搭建与运行机制”的核心考点，以下表述最为准确的是？",
+    "stem": "在搜索引擎中输入 \"机器学习\" -视频 site:edu.cn，这条检索式的含义是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "在 edu.cn 域名的网站内检索包含完整短语“机器学习”且排除含“视频”一词的页面"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "检索所有关于机器学习视频教程的教育网站"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "把“机器学习”翻译成英文后在国外网站检索"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "只检索标题中含有“机器学习”三个字以内的页面"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“信息检索资料整理与研究能力 环境依赖搭建与运行机制”的正确答案为 A。解析：在 信息检索资料整理与研究能力 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "双引号表示精确短语匹配；减号排除包含该词的结果；site: 限定检索范围为指定域名（edu.cn 为中国教育科研网域名）。组合使用这三种运算符可以大幅提升检索精度，是信息检索的基本功。",
     "tags": [
-      "信息检索资料整理与研究能力",
-      "基础考点"
+      "信息检索",
+      "检索运算符"
     ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "difficulty": "easy",
+    "chapter": "mod-information-literacy-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-information-literacy-q-2",
-    "slug": "question-course-1-3",
+    "slug": "question-2",
     "type": "single",
-    "stem": "在学习 [信息检索资料整理与研究能力] 的过程里，关于“信息检索资料整理与研究能力 配置文件覆盖与属性解析”的核心考点，以下表述最为准确的是？",
+    "stem": "布尔检索中，检索式 “远程办公 AND (效率 OR 生产力)” 会命中哪类文献？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "同时包含“远程办公”，且至少包含“效率”“生产力”其中之一的文献"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "包含“远程办公”“效率”“生产力”三个词全部的文献"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "只要包含三个词中任意一个即可命中"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "包含“远程办公”但不包含“效率”和“生产力”的文献"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“信息检索资料整理与研究能力 配置文件覆盖与属性解析”的正确答案为 A。解析：在 信息检索资料整理与研究能力 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "AND 要求两侧条件同时满足，OR 表示任一满足即可，括号决定运算优先级。因此该式命中“远程办公”与（“效率”或“生产力”）同时出现的文献。B 把 OR 误解为 AND；C 把整体当成 OR；D 描述的是 NOT 的效果。",
     "tags": [
-      "信息检索资料整理与研究能力",
-      "基础考点"
+      "布尔检索",
+      "文献检索"
     ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "difficulty": "easy",
+    "chapter": "mod-information-literacy-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-information-literacy-q-3",
-    "slug": "question-course-2-4",
+    "slug": "question-3",
     "type": "single",
-    "stem": "在学习 [信息检索资料整理与研究能力] 的过程里，关于“信息检索资料整理与研究能力 API 接口规范与数据通信”的核心考点，以下表述最为准确的是？",
+    "stem": "评估网络信息可信度的 CRAAP 框架包含五个维度，它们是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "时效性、相关性、权威性、准确性、目的性"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "标题、摘要、正文、图表、参考文献"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "点赞数、转发数、评论数、收藏数、粉丝数"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "价格、速度、界面、口碑、售后"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“信息检索资料整理与研究能力 API 接口规范与数据通信”的正确答案为 A。解析：在 信息检索资料整理与研究能力 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "CRAAP 即 Currency（时效性）、Relevance（相关性）、Authority（权威性）、Accuracy（准确性）、Purpose（目的性），是图书馆界广泛使用的信息评估框架。B 是文献的结构要素；C 是社交热度指标，热度不等于可信度；D 与信息评估无关。",
     "tags": [
-      "信息检索资料整理与研究能力",
-      "基础考点"
+      "信息评估",
+      "CRAAP"
     ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "difficulty": "easy",
+    "chapter": "mod-information-literacy-c-3",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-information-literacy-q-4",
-    "slug": "question-course-2-5",
+    "slug": "question-4",
     "type": "single",
-    "stem": "在学习 [信息检索资料整理与研究能力] 的过程里，关于“信息检索资料整理与研究能力 核心控制器与数据校验机制”的核心考点，以下表述最为准确的是？",
+    "stem": "下列哪项属于一次文献（原始文献 / primary source）？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "报告原创实验过程与数据的期刊研究论文"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "对某领域近十年研究进行梳理的综述文章"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "百科全书中对该主题的概述词条"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "教科书中对经典理论的归纳讲解"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“信息检索资料整理与研究能力 核心控制器与数据校验机制”的正确答案为 A。解析：在 信息检索资料整理与研究能力 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "一次文献是原始信息的直接载体：原创研究论文、实验数据、专利、原始档案等。综述、百科词条、教科书都是对一次文献进行加工、归纳后的二次或三次文献。研究工作中溯源到一次文献是保证信息准确的关键。",
     "tags": [
-      "信息检索资料整理与研究能力",
-      "基础考点"
+      "文献类型",
+      "一次文献"
     ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "difficulty": "easy",
+    "chapter": "mod-information-literacy-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-information-literacy-q-5",
-    "slug": "question-course-3-6",
+    "slug": "question-5",
     "type": "single",
-    "stem": "在学习 [信息检索资料整理与研究能力] 的过程里，关于“信息检索资料整理与研究能力 缓存优化与垃圾回收调优”的核心考点，以下表述最为准确的是？",
+    "stem": "在他人观点基础上写作时，正确避免抄袭（plagiarism）的做法是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "无论是直接引用还是转述改写他人观点，都注明出处；直接引用还需加引号"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "只要把原文的语序打乱、替换几个同义词，就无需注明出处"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "网络上的免费内容不受著作权保护，可以直接复制"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "只有逐字复制超过一个自然段才算抄袭"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“信息检索资料整理与研究能力 缓存优化与垃圾回收调优”的正确答案为 A。解析：在 信息检索资料整理与研究能力 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "学术规范的核心是：他人的观点、数据、表述无论以何种形式使用都必须注明来源；直接引用加引号并标页码，转述（paraphrase）同样要标注。改写不标注属于“洗稿式抄袭”；免费公开不等于放弃著作权；抄袭的判定看的是观点与表达的挪用，不以字数为界。",
     "tags": [
-      "信息检索资料整理与研究能力",
-      "基础考点"
+      "学术诚信",
+      "引用规范"
     ],
-    "difficulty": "medium",
-    "chapter": "course-3",
+    "difficulty": "easy",
+    "chapter": "mod-information-literacy-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-information-literacy-q-6",
-    "slug": "question-course-3-7",
+    "slug": "question-6",
     "type": "single",
-    "stem": "在学习 [信息检索资料整理与研究能力] 的过程里，关于“信息检索资料整理与研究能力 可观测性日志与分布式链路监控”的核心考点，以下表述最为准确的是？",
+    "stem": "看到一条耸动的社交媒体消息声称“某食品致癌”，符合信息素养的第一反应是？",
     "options": [
       {
         "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
+        "text": "先核查信源：追溯原始出处、查证发布者资质，并检索权威机构与事实核查平台的说法"
       },
       {
         "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
+        "text": "立刻转发提醒亲友，宁可信其有"
       },
       {
         "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
+        "text": "看评论区大多数人相信，就跟着相信"
       },
       {
         "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
+        "text": "只看标题就足以判断真伪"
       }
     ],
     "answer": [
-      "0"
+      "A"
     ],
-    "explanation": "关于“信息检索资料整理与研究能力 可观测性日志与分布式链路监控”的正确答案为 A。解析：在 信息检索资料整理与研究能力 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
+    "explanation": "面对可疑信息应“先核查后传播”：追溯一手来源、核实发布者身份与利益关系、交叉验证权威机构（如疾控、监管部门）和事实核查平台的信息。未经核实的转发会成为谣言扩散的一环；评论区从众和标题党判断都是典型的信息素养误区。",
     "tags": [
-      "信息检索资料整理与研究能力",
-      "基础考点"
+      "事实核查",
+      "谣言识别"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-information-literacy-c-3",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-information-literacy-q-7",
+    "slug": "question-7",
+    "type": "single",
+    "stem": "关于学术文献数据库与普通搜索引擎的区别，下列说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "知网、Web of Science 等学术数据库收录经同行评审的文献并提供结构化检索字段，比普通网页搜索更适合系统性文献调研"
+      },
+      {
+        "key": "B",
+        "text": "普通搜索引擎的结果都经过同行评审，学术数据库则没有质量控制"
+      },
+      {
+        "key": "C",
+        "text": "学术数据库只能检索纸质图书，不收录期刊论文"
+      },
+      {
+        "key": "D",
+        "text": "两者检索结果完全相同，只是界面不同"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "学术数据库（知网、万方、Web of Science、Scopus、PubMed 等）以经同行评审的期刊论文、会议论文、学位论文为主，支持按题名、作者、关键词、被引次数等字段精确检索与引文追踪，是系统性文献调研的主阵地。B 正好说反了；C、D 与事实不符。",
+    "tags": [
+      "学术数据库",
+      "文献检索"
     ],
     "difficulty": "medium",
-    "chapter": "course-3",
+    "chapter": "mod-information-literacy-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-information-literacy-q-8",
+    "slug": "question-8",
+    "type": "single",
+    "stem": "“信息茧房 / 过滤气泡（filter bubble）”现象的成因与应对，下列表述最准确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "个性化推荐算法倾向于推送与用户既有偏好一致的内容，应对之道包括主动检索多元信源、关注立场不同的优质媒体"
+      },
+      {
+        "key": "B",
+        "text": "它是政府强制屏蔽信息造成的，个人无法应对"
+      },
+      {
+        "key": "C",
+        "text": "只要不使用社交媒体就完全不会受影响"
+      },
+      {
+        "key": "D",
+        "text": "它可以让人只看到自己喜欢的内容，是纯粹的好事"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "过滤气泡源于推荐系统基于点击、停留等行为持续强化用户既有偏好，叠加确认偏误使观点日益单一。应对策略是有意识地跨出舒适区：订阅多元信源、使用无个性化的检索方式、主动阅读对立观点。它不是行政屏蔽（B）；任何个性化信息环境都可能产生（C）；长期单一信息饮食会损害判断力（D）。",
+    "tags": [
+      "信息茧房",
+      "算法推荐"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-information-literacy-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-information-literacy-q-9",
+    "slug": "question-9",
+    "type": "single",
+    "stem": "确认偏误（confirmation bias）对信息获取的影响是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "人们倾向于寻找、相信并记住支持自己已有观点的信息，而忽视或贬低相反证据"
+      },
+      {
+        "key": "B",
+        "text": "人们总是更相信最新发布的信息"
+      },
+      {
+        "key": "C",
+        "text": "人们只相信经过官方确认的信息"
+      },
+      {
+        "key": "D",
+        "text": "人们无法记住任何与数字有关的信息"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "确认偏误是最普遍的认知偏差之一：检索时只输入支持自己立场的关键词、只点开合意的结果、对反例吹毛求疵。对抗方法包括：主动检索反方证据、设置“魔鬼代言人”式的反向检索式、评估证据时采用统一标准。B、C、D 均非确认偏误的定义。",
+    "tags": [
+      "认知偏差",
+      "批判性思维"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-information-literacy-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-information-literacy-q-10",
+    "slug": "question-10",
+    "type": "single",
+    "stem": "整理文献时使用 Zotero、EndNote 等文献管理工具的核心价值是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "集中管理文献元数据与 PDF 全文，支持标签分类笔记，并在写作时按指定格式自动生成引文和参考文献表"
+      },
+      {
+        "key": "B",
+        "text": "自动替用户撰写论文正文"
+      },
+      {
+        "key": "C",
+        "text": "绕过数据库权限免费下载任何付费文献"
+      },
+      {
+        "key": "D",
+        "text": "只能给文件重命名，其余功能与普通文件夹无异"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "文献管理工具解决三大痛点：一键抓取文献元数据并与全文关联；用文件夹、标签、笔记组织知识；与 Word/LaTeX 集成，按 GB/T 7714、APA 等格式自动生成引文与参考文献表，换格式时一键切换。它不代写论文，也不能绕过版权与访问权限。",
+    "tags": [
+      "文献管理",
+      "Zotero"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-information-literacy-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-information-literacy-q-11",
+    "slug": "question-11",
+    "type": "single",
+    "stem": "对网络流传的一张“突发事件现场”图片进行核查，下列手段最有效的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用以图搜图（反向图片搜索）查找图片最早出处，核对拍摄时间地点是否与事件描述相符"
+      },
+      {
+        "key": "B",
+        "text": "看图片清晰度，高清图一定是真的"
+      },
+      {
+        "key": "C",
+        "text": "统计图片的转发量，转发越多越可信"
+      },
+      {
+        "key": "D",
+        "text": "询问转发给自己的朋友是否相信"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "“旧图配新闻”是最常见的图片类不实信息手法。反向图片搜索（Google Images、TinEye 等）能追溯图片的最早发布记录，比对时间、地点、场景细节即可识破移花接木；有条件时还可结合 EXIF 信息与地理特征验证。清晰度、转发量、熟人态度都与真实性无关。",
+    "tags": [
+      "事实核查",
+      "图片溯源"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-information-literacy-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-information-literacy-q-12",
+    "slug": "question-12",
+    "type": "single",
+    "stem": "阅读一篇声称“某习惯使患病风险提高 50%”的报道时，具备统计素养的读者首先应当追问的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "基础风险（绝对风险）是多少——从 0.02% 升到 0.03% 与从 10% 升到 15% 意义完全不同，同时关注样本量与研究设计"
+      },
+      {
+        "key": "B",
+        "text": "报道的标题是否足够醒目"
+      },
+      {
+        "key": "C",
+        "text": "50% 这个数字是否为整数"
+      },
+      {
+        "key": "D",
+        "text": "文章配图是否精美"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "“风险提高 50%”是相对风险表述，若绝对基线极低，实际影响可能微乎其微。媒体常用相对风险制造耸动效果。此外还应关注：样本量、是观察性研究还是随机对照试验、相关是否被夸大为因果、是否有利益冲突。标题、整数、配图都与证据质量无关。",
+    "tags": [
+      "统计素养",
+      "数据解读"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-information-literacy-c-3",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-information-literacy-q-13",
+    "slug": "question-13",
+    "type": "single",
+    "stem": "使用生成式 AI（如大语言模型）辅助资料调研时，最需要警惕的风险是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "模型可能产生“幻觉”，编造看似可信的事实甚至不存在的参考文献，关键信息必须回溯到可靠原始来源核实"
+      },
+      {
+        "key": "B",
+        "text": "AI 输出的内容都经过权威机构逐条审核，可直接引用"
+      },
+      {
+        "key": "C",
+        "text": "AI 只会拒绝回答，不会给出错误信息"
+      },
+      {
+        "key": "D",
+        "text": "AI 生成的参考文献一定真实存在，只是格式可能不规范"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "大语言模型基于概率生成文本，可能自信地输出错误事实，甚至虚构作者、标题、DOI 俱全的“参考文献”。正确用法是把 AI 当作调研起点：用它梳理思路、提供线索，再逐条在学术数据库或权威信源中验证。B、C、D 都高估了生成内容的可靠性。",
+    "tags": [
+      "AI素养",
+      "信息核实"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-information-literacy-c-1",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-information-literacy-q-14",
+    "slug": "question-14",
+    "type": "single",
+    "stem": "撰写文献综述前制定检索策略，下列做法最规范的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "先明确研究问题，拆解出核心概念及其同义词/相关词，构造布尔检索式在多个数据库检索，并记录检索式与筛选标准以便复现"
+      },
+      {
+        "key": "B",
+        "text": "在一个搜索引擎里搜一次，取前十条结果作为全部文献"
+      },
+      {
+        "key": "C",
+        "text": "只阅读自己导师发表的论文"
+      },
+      {
+        "key": "D",
+        "text": "按发表年份随机抽取若干篇文献"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "系统性检索的规范流程：研究问题概念化 → 每个概念列出同义词、上下位词 → 用 AND/OR 组合成检索式 → 在多个数据库执行并配合引文追踪（滚雪球）→ 记录检索式、日期、纳入排除标准保证可复现。B、C、D 都会造成严重的文献覆盖偏差。",
+    "tags": [
+      "文献综述",
+      "检索策略"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-information-literacy-c-2",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-information-literacy-q-15",
+    "slug": "question-15",
+    "type": "multiple",
+    "stem": "判断一个网站信息是否可信时，下列哪些是有效的核查线索？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "查看“关于我们”页面，确认运营主体、资质与联系方式"
+      },
+      {
+        "key": "B",
+        "text": "核查文章是否署名、作者是否具备相关领域背景"
+      },
+      {
+        "key": "C",
+        "text": "检查关键论断是否给出可追溯的数据来源或参考文献"
+      },
+      {
+        "key": "D",
+        "text": "网页设计精美、广告位多，说明内容一定可信"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "运营主体透明度、作者资质、论断可溯源是评估权威性与准确性的核心线索，对应 CRAAP 中的 Authority 与 Accuracy。而视觉设计精良只说明制作投入，大量广告甚至提示商业动机（Purpose 维度需要警惕），与内容可信度没有正相关。",
+    "tags": [
+      "信息评估",
+      "网站核查"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-information-literacy-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-information-literacy-q-16",
+    "slug": "question-16",
+    "type": "multiple",
+    "stem": "以下哪些做法有助于扩大文献调研的查全率（recall）？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "为核心概念补充同义词、近义词和英文对应词，用 OR 连接"
+      },
+      {
+        "key": "B",
+        "text": "使用截词符（如 comput*）匹配同一词根的不同形态"
+      },
+      {
+        "key": "C",
+        "text": "从已命中的高相关文献出发，追踪其参考文献与被引文献（滚雪球法）"
+      },
+      {
+        "key": "D",
+        "text": "把所有关键词都用 NOT 连接，尽量排除结果"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "查全率关注“该找到的有没有漏掉”：同义词扩展（OR）、截词符匹配词形变化、引文滚雪球（向前追参考文献、向后追施引文献）都是扩大覆盖面的经典手段。NOT 是收缩结果、提高查准率的运算符，滥用会大量误伤相关文献，与扩大查全率背道而驰。",
+    "tags": [
+      "检索策略",
+      "查全率"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-information-literacy-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-information-literacy-q-17",
+    "slug": "question-17",
+    "type": "multiple",
+    "stem": "下列哪些属于常见的不实信息（misinformation/disinformation）手法？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "移花接木：用旧照片或无关视频配上新事件的文字说明"
+      },
+      {
+        "key": "B",
+        "text": "断章取义：截取原话的一部分，扭曲发言者的本意"
+      },
+      {
+        "key": "C",
+        "text": "冒充信源：模仿权威媒体的名称、排版或账号发布虚假内容"
+      },
+      {
+        "key": "D",
+        "text": "注明出处并完整引用权威机构的原始报告"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "旧素材重新配文（out-of-context）、断章取义（selective editing）、冒充权威信源（impostor content）是事实核查机构总结的典型手法，还有完全捏造、篡改图表、误导性统计等。D 恰恰是负责任的信息传播方式，不属于不实信息手法。",
+    "tags": [
+      "不实信息",
+      "谣言识别"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-information-literacy-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-information-literacy-q-18",
+    "slug": "question-18",
+    "type": "multiple",
+    "stem": "构建个人知识管理（PKM）体系时，下列原则值得采纳的有？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "text": "收集时保留原始出处链接，确保日后可溯源与引用"
+      },
+      {
+        "key": "B",
+        "text": "用自己的话改写要点（渐进式总结），而非单纯堆积剪藏原文"
+      },
+      {
+        "key": "C",
+        "text": "通过标签、双向链接等方式建立笔记间的关联，定期回顾整理"
+      },
+      {
+        "key": "D",
+        "text": "剪藏收集的数量越多越好，无需消化加工"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "有效的 PKM 强调“输入-加工-连接-输出”闭环：保留出处保证可信可引；用自己的话重述才能真正内化（费曼技巧的应用）；关联与回顾让知识形成网络（如 Zettelkasten 卡片盒方法）。只囤积不加工的“松鼠症”式剪藏只会制造虚假的掌握感。",
+    "tags": [
+      "知识管理",
+      "笔记方法"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-information-literacy-c-3",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-information-literacy-q-19",
+    "slug": "question-19",
+    "type": "judge",
+    "stem": "在搜索引擎中给关键词加上英文双引号（如 \"深度学习框架\"），表示要求结果精确匹配这一完整短语。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。双引号是精确短语检索运算符，可避免搜索引擎对词组进行拆分、改写或同义替换，适合检索专有名词、固定搭配或特定报错信息。",
+    "tags": [
+      "信息检索",
+      "检索运算符"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-information-literacy-c-1",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-information-literacy-q-20",
+    "slug": "question-20",
+    "type": "judge",
+    "stem": "一条信息的转发量和点赞量越高，其内容的真实性就越有保障。",
+    "options": [],
+    "answer": [
+      "F"
+    ],
+    "explanation": "错误。传播热度反映的是情绪感染力和算法助推，与真实性无关；研究表明耸动的虚假消息往往比真实新闻传播得更快更广。判断真实性要靠信源核查与交叉验证，而不是社交热度指标。",
+    "tags": [
+      "谣言识别",
+      "社交媒体"
+    ],
+    "difficulty": "easy",
+    "chapter": "mod-information-literacy-c-2",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-information-literacy-q-21",
+    "slug": "question-21",
+    "type": "judge",
+    "stem": "转述（paraphrase）他人研究成果时，即使完全用自己的语言重新表达，也仍然需要注明原始出处。",
+    "options": [],
+    "answer": [
+      "T"
+    ],
+    "explanation": "正确。引用规范保护的不仅是文字表达，还包括观点、数据与研究成果的归属。转述改变的只是表达形式，思想仍来自原作者，不注明出处即构成抄袭。只有公知常识（common knowledge）可以免于标注。",
+    "tags": [
+      "学术诚信",
+      "引用规范"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-information-literacy-c-3",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-information-literacy-q-22",
+    "slug": "question-22",
+    "type": "judge",
+    "stem": "经过同行评审（peer review）发表的论文，其结论就是绝对正确、永远不会被推翻的。",
+    "options": [],
+    "answer": [
+      "F"
+    ],
+    "explanation": "错误。同行评审只是质量门槛，评审者核查方法与论证的合理性，并不能保证结论为真。已发表论文可能因数据问题、方法缺陷甚至造假而被撤稿；科学结论本质上是可修正的，需要后续研究的重复验证。阅读文献时仍需批判性评估证据强度。",
+    "tags": [
+      "同行评审",
+      "批判性思维"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-information-literacy-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-information-literacy-q-23",
+    "slug": "question-23",
+    "type": "short",
+    "stem": "检索时限定只在某个特定网站或域名范围内搜索（例如仅在政府网站内检索），应使用哪个搜索运算符？（写出运算符名称）",
+    "options": [],
+    "answer": [
+      "site:|site|site运算符|site指令"
+    ],
+    "explanation": "答案是 site: 运算符。用法如 “政策解读 site:gov.cn”，将结果限定在指定域名内，常用于在权威机构官网范围内核实信息；类似的还有 filetype:（限定文件类型）、intitle:（限定标题）等高级检索指令。",
+    "tags": [
+      "信息检索",
+      "检索运算符"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-information-literacy-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-information-literacy-q-24",
+    "slug": "question-24",
+    "type": "short",
+    "stem": "个性化推荐算法长期只推送符合用户既有偏好的内容，使人接触的信息与观点日益同质化。这种现象通常被称为什么？（写出常用中文术语之一）",
+    "options": [],
+    "answer": [
+      "信息茧房|过滤气泡|filter bubble|回音室|回声室|echo chamber"
+    ],
+    "explanation": "答案是信息茧房（或过滤气泡 filter bubble、回音室效应 echo chamber）。三个术语侧重略有不同：过滤气泡强调算法筛选，回音室强调同质群体内的观点互相强化，信息茧房是中文语境的概括性说法。应对方式是主动构建多元化的信息获取渠道。",
+    "tags": [
+      "信息茧房",
+      "算法推荐"
+    ],
+    "difficulty": "hard",
+    "chapter": "mod-information-literacy-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
   }
 ]

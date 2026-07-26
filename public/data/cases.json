@@ -5,11 +5,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000353",
-      "in-q-000848",
-      "in-q-001400"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -29,11 +25,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003181",
-      "in-q-001087",
-      "in-q-002269"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -53,11 +45,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001243",
-      "in-q-001653",
-      "in-q-003150"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -77,11 +65,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001391",
-      "in-q-002060",
-      "in-q-000831"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -101,11 +85,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002702",
-      "in-q-001351",
-      "in-q-001398"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -125,11 +105,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002185",
-      "in-q-000892",
-      "in-q-001484"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -149,11 +125,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000016",
-      "in-q-002994",
-      "in-q-000308"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -173,11 +145,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000771",
-      "in-q-001391",
-      "in-q-003160"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -197,11 +165,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002942",
-      "in-q-001095",
-      "in-q-000352"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -221,11 +185,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001510",
-      "in-q-001592",
-      "in-q-002206"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -245,11 +205,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002197",
-      "in-q-002019",
-      "in-q-001768"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -269,11 +225,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002745",
-      "in-q-000619",
-      "in-q-000390"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -293,11 +245,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000806",
-      "in-q-000878",
-      "in-q-002433"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -317,11 +265,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002385",
-      "in-q-000916",
-      "in-q-001581"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -341,11 +285,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002771",
-      "in-q-002279",
-      "in-q-003160"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -365,11 +305,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003164",
-      "in-q-002408",
-      "in-q-001856"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -389,11 +325,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001033",
-      "in-q-002267",
-      "in-q-001215"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -413,11 +345,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001387",
-      "in-q-002398",
-      "in-q-002518"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -437,11 +365,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001912",
-      "in-q-002159",
-      "in-q-002183"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -461,11 +385,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000934",
-      "in-q-001276",
-      "in-q-000908"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -485,11 +405,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000331",
-      "in-q-001279",
-      "in-q-000010"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -509,11 +425,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000660",
-      "in-q-002245",
-      "in-q-001064"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -533,11 +445,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001943",
-      "in-q-001558",
-      "in-q-002722"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -557,11 +465,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002283",
-      "in-q-000885",
-      "in-q-001793"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -581,11 +485,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002936",
-      "in-q-001820",
-      "in-q-002622"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -605,11 +505,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003477",
-      "in-q-002509",
-      "in-q-000477"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -629,11 +525,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002046",
-      "in-q-001000",
-      "in-q-002508"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -653,11 +545,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001900",
-      "in-q-001660",
-      "in-q-002592"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -677,11 +565,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002498",
-      "in-q-003319",
-      "in-q-000120"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -701,11 +585,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003156",
-      "in-q-001430",
-      "in-q-002991"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -725,11 +605,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002989",
-      "in-q-001612",
-      "in-q-002741"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -749,11 +625,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002139",
-      "in-q-001312",
-      "in-q-002881"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -773,11 +645,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003061",
-      "in-q-002259",
-      "in-q-000592"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -797,11 +665,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001536",
-      "in-q-002953",
-      "in-q-000485"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -821,11 +685,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001653",
-      "in-q-001576",
-      "in-q-000863"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -845,11 +705,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000346",
-      "in-q-000289",
-      "in-q-002480"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -869,11 +725,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001136",
-      "in-q-000110",
-      "in-q-001820"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -893,11 +745,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001306",
-      "in-q-000493",
-      "in-q-002402"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -917,11 +765,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001628",
-      "in-q-000101",
-      "in-q-000795"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -941,11 +785,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000387",
-      "in-q-000915",
-      "in-q-001276"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -965,11 +805,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001531",
-      "in-q-003406",
-      "in-q-002951"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -989,11 +825,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003143",
-      "in-q-001561",
-      "in-q-003488"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003221",
-      "in-q-001922",
-      "in-q-000994"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003270",
-      "in-q-003327",
-      "in-q-000671"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001079",
-      "in-q-000359",
-      "in-q-000444"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001675",
-      "in-q-002006",
-      "in-q-002245"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001476",
-      "in-q-000649",
-      "in-q-002737"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001771",
-      "in-q-000424",
-      "in-q-000622"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001119",
-      "in-q-000069",
-      "in-q-002098"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003044",
-      "in-q-000415",
-      "in-q-002344"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002582",
-      "in-q-001857",
-      "in-q-000569"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000004",
-      "in-q-003124",
-      "in-q-000455"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000356",
-      "in-q-001820",
-      "in-q-002851"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002117",
-      "in-q-000468",
-      "in-q-002113"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002304",
-      "in-q-002804",
-      "in-q-002740"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001286",
-      "in-q-001820",
-      "in-q-002329"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002560",
-      "in-q-000370",
-      "in-q-002773"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002089",
-      "in-q-002444",
-      "in-q-003316"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000372",
-      "in-q-001963",
-      "in-q-002965"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002681",
-      "in-q-003298",
-      "in-q-001593"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003316",
-      "in-q-000703",
-      "in-q-002525"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001051",
-      "in-q-000310",
-      "in-q-001533"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000496",
-      "in-q-000562",
-      "in-q-000733"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001413",
-      "in-q-001501",
-      "in-q-000357"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001494",
-      "in-q-000477",
-      "in-q-003205"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003293",
-      "in-q-000585",
-      "in-q-003411"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003400",
-      "in-q-001225",
-      "in-q-001164"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003325",
-      "in-q-003426",
-      "in-q-001308"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000477",
-      "in-q-000047",
-      "in-q-000933"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000537",
-      "in-q-001885",
-      "in-q-001248"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002850",
-      "in-q-002710",
-      "in-q-002990"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001701",
-      "in-q-001001",
-      "in-q-002672"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001598",
-      "in-q-001738",
-      "in-q-003039"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002207",
-      "in-q-000696",
-      "in-q-000233"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003259",
-      "in-q-002242",
-      "in-q-002933"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-000059",
-      "in-q-000571",
-      "in-q-003370"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-003465",
-      "in-q-002538",
-      "in-q-001888"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002056",
-      "in-q-000410",
-      "in-q-000676"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-002251",
-      "in-q-002992",
-      "in-q-001423"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "in-q-001508",
-      "in-q-003203",
-      "in-q-003075"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002607",
-      "in-q-003242",
-      "in-q-002424"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001518",
-      "in-q-000215",
-      "in-q-002832"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000277",
-      "in-q-001696",
-      "in-q-001980"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002682",
-      "in-q-002577",
-      "in-q-000489"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-003291",
-      "in-q-002303",
-      "in-q-003146"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001085",
-      "in-q-002435",
-      "in-q-003130"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002322",
-      "in-q-002114",
-      "in-q-003273"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000127",
-      "in-q-000414",
-      "in-q-001057"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002382",
-      "in-q-001361",
-      "in-q-000872"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000620",
-      "in-q-001405",
-      "in-q-002119"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-003035",
-      "in-q-001755",
-      "in-q-002669"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-003140",
-      "in-q-002970",
-      "in-q-002724"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001203",
-      "in-q-000760",
-      "in-q-000890"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-003273",
-      "in-q-000073",
-      "in-q-001429"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-003069",
-      "in-q-003352",
-      "in-q-003496"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001509",
-      "in-q-000603",
-      "in-q-003134"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001393",
-      "in-q-000917",
-      "in-q-001538"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000833",
-      "in-q-002680",
-      "in-q-003088"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000395",
-      "in-q-001439",
-      "in-q-000010"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000540",
-      "in-q-001261",
-      "in-q-002419"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002589",
-      "in-q-002455",
-      "in-q-001720"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001136",
-      "in-q-002708",
-      "in-q-000943"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000539",
-      "in-q-002750",
-      "in-q-001130"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000170",
-      "in-q-002428",
-      "in-q-001141"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-003299",
-      "in-q-002942",
-      "in-q-001718"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000361",
-      "in-q-002811",
-      "in-q-000621"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-003223",
-      "in-q-003179",
-      "in-q-000005"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002244",
-      "in-q-002737",
-      "in-q-000866"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000721",
-      "in-q-002405",
-      "in-q-003072"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000145",
-      "in-q-003337",
-      "in-q-000435"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002597",
-      "in-q-001334",
-      "in-q-000265"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000219",
-      "in-q-000594",
-      "in-q-002786"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001305",
-      "in-q-002713",
-      "in-q-000780"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001097",
-      "in-q-001005",
-      "in-q-000602"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002211",
-      "in-q-002644",
-      "in-q-001095"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001603",
-      "in-q-001568",
-      "in-q-003186"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000061",
-      "in-q-002348",
-      "in-q-001374"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000481",
-      "in-q-001039",
-      "in-q-001402"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001750",
-      "in-q-000966",
-      "in-q-001602"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000287",
-      "in-q-000087",
-      "in-q-001960"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000473",
-      "in-q-002287",
-      "in-q-003089"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002031",
-      "in-q-000089",
-      "in-q-001052"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001643",
-      "in-q-001659",
-      "in-q-001553"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001744",
-      "in-q-001243",
-      "in-q-000077"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002576",
-      "in-q-001327",
-      "in-q-001807"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000741",
-      "in-q-002901",
-      "in-q-000953"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002445",
-      "in-q-003127",
-      "in-q-002108"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001521",
-      "in-q-002519",
-      "in-q-002625"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002883",
-      "in-q-001799",
-      "in-q-000781"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001688",
-      "in-q-001437",
-      "in-q-002204"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002126",
-      "in-q-002564",
-      "in-q-002023"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002070",
-      "in-q-003311",
-      "in-q-002547"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001795",
-      "in-q-000485",
-      "in-q-001947"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001527",
-      "in-q-000141",
-      "in-q-003370"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002972",
-      "in-q-001869",
-      "in-q-003369"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001944",
-      "in-q-001553",
-      "in-q-000227"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000258",
-      "in-q-000634",
-      "in-q-000004"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000266",
-      "in-q-003154",
-      "in-q-000514"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-003226",
-      "in-q-000623",
-      "in-q-001846"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000754",
-      "in-q-003366",
-      "in-q-002784"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001280",
-      "in-q-001038",
-      "in-q-001276"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002912",
-      "in-q-000635",
-      "in-q-003062"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001020",
-      "in-q-000447",
-      "in-q-000551"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001902",
-      "in-q-000468",
-      "in-q-000218"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002690",
-      "in-q-001191",
-      "in-q-002683"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000976",
-      "in-q-000393",
-      "in-q-001679"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002962",
-      "in-q-002298",
-      "in-q-000639"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000090",
-      "in-q-001955",
-      "in-q-000633"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-003326",
-      "in-q-003001",
-      "in-q-001264"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-001001",
-      "in-q-001301",
-      "in-q-001927"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000228",
-      "in-q-000643",
-      "in-q-002933"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002396",
-      "in-q-001305",
-      "in-q-001214"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002517",
-      "in-q-003382",
-      "in-q-001459"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002439",
-      "in-q-000811",
-      "in-q-000633"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002482",
-      "in-q-002665",
-      "in-q-001166"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-002862",
-      "in-q-002452",
-      "in-q-002335"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000008",
-      "in-q-002537",
-      "in-q-001400"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000472",
-      "in-q-001023",
-      "in-q-000501"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000069",
-      "in-q-001762",
-      "in-q-002577"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "in-q-000901",
-      "in-q-001784",
-      "in-q-001279"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000907",
-      "in-q-000244",
-      "in-q-000305"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003025",
-      "in-q-000334",
-      "in-q-000916"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001703",
-      "in-q-000937",
-      "in-q-002656"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002709",
-      "in-q-000682",
-      "in-q-002316"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001684",
-      "in-q-001191",
-      "in-q-002976"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000918",
-      "in-q-001303",
-      "in-q-003140"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003269",
-      "in-q-000594",
-      "in-q-003263"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001919",
-      "in-q-000010",
-      "in-q-000094"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000814",
-      "in-q-000423",
-      "in-q-001833"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000257",
-      "in-q-001195",
-      "in-q-002516"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001977",
-      "in-q-001063",
-      "in-q-002848"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002481",
-      "in-q-000857",
-      "in-q-002906"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001431",
-      "in-q-002759",
-      "in-q-000469"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000921",
-      "in-q-002736",
-      "in-q-002413"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001074",
-      "in-q-001405",
-      "in-q-003020"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003108",
-      "in-q-002625",
-      "in-q-002116"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002328",
-      "in-q-002478",
-      "in-q-002112"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001836",
-      "in-q-000242",
-      "in-q-001626"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003282",
-      "in-q-000042",
-      "in-q-003226"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002655",
-      "in-q-000215",
-      "in-q-000654"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000753",
-      "in-q-000746",
-      "in-q-002607"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001528",
-      "in-q-001667",
-      "in-q-002703"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002877",
-      "in-q-003118",
-      "in-q-003426"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000768",
-      "in-q-003099",
-      "in-q-001909"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000635",
-      "in-q-001755",
-      "in-q-003431"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002966",
-      "in-q-000473",
-      "in-q-000600"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001450",
-      "in-q-003400",
-      "in-q-001675"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000763",
-      "in-q-000006",
-      "in-q-000301"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002935",
-      "in-q-001682",
-      "in-q-002545"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002933",
-      "in-q-001410",
-      "in-q-002386"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000954",
-      "in-q-000828",
-      "in-q-000713"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000960",
-      "in-q-002896",
-      "in-q-002584"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003376",
-      "in-q-000060",
-      "in-q-000299"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001852",
-      "in-q-001554",
-      "in-q-003027"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003064",
-      "in-q-000044",
-      "in-q-002025"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003363",
-      "in-q-002536",
-      "in-q-000833"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001627",
-      "in-q-003424",
-      "in-q-002406"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001070",
-      "in-q-001801",
-      "in-q-000409"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002123",
-      "in-q-001107",
-      "in-q-003432"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003070",
-      "in-q-000177",
-      "in-q-001870"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002776",
-      "in-q-003128",
-      "in-q-001581"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000802",
-      "in-q-001918",
-      "in-q-000479"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001953",
-      "in-q-003485",
-      "in-q-000306"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000959",
-      "in-q-001227",
-      "in-q-000009"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002909",
-      "in-q-000841",
-      "in-q-000016"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002269",
-      "in-q-001280",
-      "in-q-002138"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001602",
-      "in-q-001498",
-      "in-q-000068"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000356",
-      "in-q-002938",
-      "in-q-003021"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003244",
-      "in-q-001258",
-      "in-q-001701"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001705",
-      "in-q-002698",
-      "in-q-001310"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003277",
-      "in-q-002763",
-      "in-q-001524"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001841",
-      "in-q-002004",
-      "in-q-003228"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000888",
-      "in-q-002974",
-      "in-q-001156"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002636",
-      "in-q-001143",
-      "in-q-003353"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002497",
-      "in-q-002766",
-      "in-q-002499"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001426",
-      "in-q-003021",
-      "in-q-000890"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001906",
-      "in-q-001534",
-      "in-q-002070"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002739",
-      "in-q-000088",
-      "in-q-002703"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001675",
-      "in-q-001906",
-      "in-q-002143"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003247",
-      "in-q-000307",
-      "in-q-001371"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002733",
-      "in-q-000219",
-      "in-q-003397"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000476",
-      "in-q-001236",
-      "in-q-001642"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000225",
-      "in-q-000909",
-      "in-q-002414"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003064",
-      "in-q-000140",
-      "in-q-000234"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003025",
-      "in-q-003237",
-      "in-q-000398"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001422",
-      "in-q-003427",
-      "in-q-003258"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000890",
-      "in-q-001192",
-      "in-q-001408"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002103",
-      "in-q-002378",
-      "in-q-002918"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000510",
-      "in-q-002803",
-      "in-q-003222"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001384",
-      "in-q-000279",
-      "in-q-003356"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003423",
-      "in-q-001471",
-      "in-q-002757"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002795",
-      "in-q-001324",
-      "in-q-000071"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002586",
-      "in-q-001029",
-      "in-q-002261"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002119",
-      "in-q-001294",
-      "in-q-001453"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000289",
-      "in-q-001291",
-      "in-q-001156"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003213",
-      "in-q-001831",
-      "in-q-002004"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001463",
-      "in-q-000209",
-      "in-q-001780"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002361",
-      "in-q-002794",
-      "in-q-001859"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000849",
-      "in-q-002011",
-      "in-q-003143"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003281",
-      "in-q-002521",
-      "in-q-001849"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001118",
-      "in-q-000964",
-      "in-q-001979"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000726",
-      "in-q-002105",
-      "in-q-001908"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000008",
-      "in-q-001533",
-      "in-q-001444"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过调研前端框架掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002810",
-      "in-q-001733",
-      "in-q-002763"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研前端框架"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过调研云服务掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001902",
-      "in-q-003216",
-      "in-q-001282"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研云服务"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过核查新闻掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000121",
-      "in-q-002376",
-      "in-q-003477"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "核查新闻"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过判断可信度掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001456",
-      "in-q-000264",
-      "in-q-001008"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断可信度"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过论文摘要笔记掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001523",
-      "in-q-000123",
-      "in-q-001931"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "论文摘要笔记"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过技术报告整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002904",
-      "in-q-000278",
-      "in-q-000193"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术报告整理"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过行业报告分析掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003385",
-      "in-q-001447",
-      "in-q-000246"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "行业报告分析"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过资料卡片整理掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002908",
-      "in-q-002086",
-      "in-q-002700"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资料卡片整理"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过Zotero文献库掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001470",
-      "in-q-001020",
-      "in-q-000313"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Zotero文献库"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过研究报告写作掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000256",
-      "in-q-003136",
-      "in-q-000976"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "研究报告写作"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过引用规范掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000206",
-      "in-q-000612",
-      "in-q-000315"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "引用规范"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过版权风险识别掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-003174",
-      "in-q-003461",
-      "in-q-002621"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版权风险识别"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过搜索课程资料掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001318",
-      "in-q-002041",
-      "in-q-002384"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "搜索课程资料"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过查找官方文档掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000657",
-      "in-q-002214",
-      "in-q-003223"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "查找官方文档"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过检索论文掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-001011",
-      "in-q-002591",
-      "in-q-001295"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "检索论文"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过比较技术方案掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-000523",
-      "in-q-002594",
-      "in-q-003219"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "比较技术方案"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过调研数据库选型掌握信息素养",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "in-q-002325",
-      "in-q-001597",
-      "in-q-003037"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "调研数据库选型"
     ],

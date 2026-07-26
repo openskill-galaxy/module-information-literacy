@@ -1,9 +1,9 @@
 [
   {
     "id": "mod-information-literacy-exam-1",
-    "slug": "final-exam",
-    "title": "信息检索资料整理与研究能力 核心期末综合自测",
-    "summary": "全面检验您对 信息检索资料整理与研究能力 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "信息检索资料整理与研究能力 基础入门测验",
+    "summary": "覆盖检索运算符、布尔逻辑、信息评估框架与学术诚信的入门知识测验。",
     "difficulty": "easy",
     "questionIds": [
       "mod-information-literacy-q-1",
@@ -11,21 +11,53 @@
       "mod-information-literacy-q-3",
       "mod-information-literacy-q-4",
       "mod-information-literacy-q-5",
-      "mod-information-literacy-q-6"
+      "mod-information-literacy-q-6",
+      "mod-information-literacy-q-15",
+      "mod-information-literacy-q-19",
+      "mod-information-literacy-q-20"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-information-literacy-exam-2",
-    "slug": "basic-exam",
-    "title": "信息检索资料整理与研究能力 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "信息检索资料整理与研究能力 进阶强化测验",
+    "summary": "聚焦学术数据库检索、事实核查手段、认知偏差识别与文献管理工具的进阶实践。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-information-literacy-q-1",
-      "mod-information-literacy-q-2",
-      "mod-information-literacy-q-3"
+      "mod-information-literacy-q-7",
+      "mod-information-literacy-q-8",
+      "mod-information-literacy-q-9",
+      "mod-information-literacy-q-10",
+      "mod-information-literacy-q-11",
+      "mod-information-literacy-q-16",
+      "mod-information-literacy-q-17",
+      "mod-information-literacy-q-21",
+      "mod-information-literacy-q-22",
+      "mod-information-literacy-q-23"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-information-literacy-exam-3",
+    "slug": "final-exam",
+    "title": "信息检索资料整理与研究能力 综合模拟考试",
+    "summary": "从检索策略到统计素养、AI 信息核实与知识管理的综合试卷，模拟真实水平评估。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-information-literacy-q-7",
+      "mod-information-literacy-q-8",
+      "mod-information-literacy-q-11",
+      "mod-information-literacy-q-12",
+      "mod-information-literacy-q-13",
+      "mod-information-literacy-q-14",
+      "mod-information-literacy-q-17",
+      "mod-information-literacy-q-18",
+      "mod-information-literacy-q-21",
+      "mod-information-literacy-q-22",
+      "mod-information-literacy-q-24"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
