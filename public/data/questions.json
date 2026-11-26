@@ -32,7 +32,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-information-literacy-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "in-kp-0002"
+    ],
     "estimated_time": 2
   },
   {
@@ -67,7 +69,7 @@
       "文献检索"
     ],
     "difficulty": "easy",
-    "chapter": "mod-information-literacy-c-2",
+    "chapter": "mod-information-literacy-c-1",
     "knowledge_points": [],
     "estimated_time": 2
   },
@@ -175,8 +177,10 @@
       "引用规范"
     ],
     "difficulty": "easy",
-    "chapter": "mod-information-literacy-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-information-literacy-c-3",
+    "knowledge_points": [
+      "in-kp-0010"
+    ],
     "estimated_time": 2
   },
   {
@@ -212,7 +216,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-information-literacy-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "in-kp-0007"
+    ],
     "estimated_time": 2
   },
   {
@@ -283,7 +289,7 @@
       "算法推荐"
     ],
     "difficulty": "medium",
-    "chapter": "mod-information-literacy-c-2",
+    "chapter": "mod-information-literacy-c-3",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -355,7 +361,7 @@
       "Zotero"
     ],
     "difficulty": "medium",
-    "chapter": "mod-information-literacy-c-1",
+    "chapter": "mod-information-literacy-c-3",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -392,7 +398,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-information-literacy-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "in-kp-0007"
+    ],
     "estimated_time": 3
   },
   {
@@ -427,7 +435,7 @@
       "数据解读"
     ],
     "difficulty": "hard",
-    "chapter": "mod-information-literacy-c-3",
+    "chapter": "mod-information-literacy-c-2",
     "knowledge_points": [],
     "estimated_time": 4
   },
@@ -537,7 +545,7 @@
       "网站核查"
     ],
     "difficulty": "easy",
-    "chapter": "mod-information-literacy-c-3",
+    "chapter": "mod-information-literacy-c-2",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -671,7 +679,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-information-literacy-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "in-kp-0002"
+    ],
     "estimated_time": 1
   },
   {
@@ -709,7 +719,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-information-literacy-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "in-kp-0010"
+    ],
     "estimated_time": 2
   },
   {
@@ -727,7 +739,7 @@
       "批判性思维"
     ],
     "difficulty": "medium",
-    "chapter": "mod-information-literacy-c-1",
+    "chapter": "mod-information-literacy-c-2",
     "knowledge_points": [],
     "estimated_time": 2
   },
@@ -747,7 +759,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-information-literacy-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "in-kp-0002"
+    ],
     "estimated_time": 2
   },
   {

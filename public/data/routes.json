@@ -7,43 +7,43 @@
     "steps": [
       {
         "order": 1,
-        "title": "信息检索资料整理与研究能力 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "检索运算符与布尔组合",
+        "description": "研习主题包括信息检索、检索运算符、布尔检索、文献检索。",
         "courseId": "mod-information-literacy-c-1",
         "lessonId": "mod-information-literacy-l-1"
       },
       {
         "order": 2,
-        "title": "信息检索资料整理与研究能力 配置文件覆盖与属性解析",
-        "description": "学习课时: 学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
+        "title": "识别文献类型与检索来源",
+        "description": "研习主题包括文献类型、一次文献、学术数据库、文献检索。",
         "courseId": "mod-information-literacy-c-1",
         "lessonId": "mod-information-literacy-l-2"
       },
       {
         "order": 3,
-        "title": "信息检索资料整理与研究能力 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "title": "核查网页与图像的出处",
+        "description": "研习主题包括信息评估、网站核查、事实核查、图片溯源。",
         "courseId": "mod-information-literacy-c-2",
         "lessonId": "mod-information-literacy-l-3"
       },
       {
         "order": 4,
-        "title": "信息检索资料整理与研究能力 核心控制器与数据校验机制",
-        "description": "学习课时: 掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
+        "title": "同行评审与证据边界",
+        "description": "研习主题包括同行评审、批判性思维、统计素养、数据解读。",
         "courseId": "mod-information-literacy-c-2",
         "lessonId": "mod-information-literacy-l-4"
       },
       {
         "order": 5,
-        "title": "信息检索资料整理与研究能力 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "title": "引用规范与文献管理",
+        "description": "研习主题包括学术诚信、引用规范、文献管理、Zotero。",
         "courseId": "mod-information-literacy-c-3",
         "lessonId": "mod-information-literacy-l-5"
       },
       {
         "order": 6,
-        "title": "信息检索资料整理与研究能力 可观测性日志与分布式链路监控",
-        "description": "学习课时: 配置全局日志收集管道，分析高负载服务下的运行指标波动。",
+        "title": "推荐算法与信息偏差",
+        "description": "研习主题包括信息茧房、算法推荐、认知偏差、批判性思维。",
         "courseId": "mod-information-literacy-c-3",
         "lessonId": "mod-information-literacy-l-6"
       }
@@ -57,22 +57,22 @@
     "steps": [
       {
         "order": 1,
-        "title": "信息检索资料整理与研究能力 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "检索运算符与布尔组合",
+        "description": "研习主题包括信息检索、检索运算符、布尔检索、文献检索。",
         "courseId": "mod-information-literacy-c-1",
         "lessonId": "mod-information-literacy-l-1"
       },
       {
         "order": 3,
-        "title": "信息检索资料整理与研究能力 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "title": "核查网页与图像的出处",
+        "description": "研习主题包括信息评估、网站核查、事实核查、图片溯源。",
         "courseId": "mod-information-literacy-c-2",
         "lessonId": "mod-information-literacy-l-3"
       },
       {
         "order": 5,
-        "title": "信息检索资料整理与研究能力 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "title": "引用规范与文献管理",
+        "description": "研习主题包括学术诚信、引用规范、文献管理、Zotero。",
         "courseId": "mod-information-literacy-c-3",
         "lessonId": "mod-information-literacy-l-5"
       }

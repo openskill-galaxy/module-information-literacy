@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "信息检索资料整理与研究能",
+  "name": "OpenSkill Galaxy — 信息检索资料整理与研究能力",
+  "description": "面向大学生技术学习者和研究型学习者的搜索技巧关键词设计资料筛选事实核查论文阅读信息源评价引用规范资料整理研究问题拆解与调研报告训练。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-information-literacy/",
+  "scope": "/module-information-literacy/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

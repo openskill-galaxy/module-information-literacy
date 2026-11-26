@@ -1,71 +1,70 @@
 [
   {
     "id": "mod-information-literacy-c-1",
-    "title": "信息检索资料整理与研究能力 架构原理与初始化",
+    "title": "检索运算符与布尔组合 / 识别文献类型与检索来源",
     "slug": "course-1",
-    "summary": "深度探索 信息检索资料整理与研究能力 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖信息检索、检索运算符、布尔检索、文献检索、文献类型、一次文献、学术数据库。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 44,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-information-literacy-l-1",
       "mod-information-literacy-l-2"
     ],
     "tags": [
       "信息检索",
-      "信息素养",
-      "资料整理",
-      "事实核查",
-      "论文阅读",
-      "研究能力",
-      "引用规范",
-      "调研报告"
+      "检索运算符",
+      "布尔检索",
+      "文献检索",
+      "文献类型",
+      "一次文献",
+      "学术数据库"
     ]
   },
   {
     "id": "mod-information-literacy-c-2",
-    "title": "信息检索资料整理与研究能力 核心机制与开发实战",
+    "title": "核查网页与图像的出处 / 同行评审与证据边界",
     "slug": "course-2",
-    "summary": "掌握 信息检索资料整理与研究能力 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖信息评估、网站核查、事实核查、图片溯源、同行评审、批判性思维、统计素养、数据解读。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 44,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-information-literacy-l-3",
       "mod-information-literacy-l-4"
     ],
     "tags": [
-      "信息检索",
-      "信息素养",
-      "资料整理",
+      "信息评估",
+      "网站核查",
       "事实核查",
-      "论文阅读",
-      "研究能力",
-      "引用规范",
-      "调研报告"
+      "图片溯源",
+      "同行评审",
+      "批判性思维",
+      "统计素养",
+      "数据解读"
     ]
   },
   {
     "id": "mod-information-literacy-c-3",
-    "title": "信息检索资料整理与研究能力 高级优化与生产部署",
+    "title": "引用规范与文献管理 / 推荐算法与信息偏差",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖学术诚信、引用规范、文献管理、Zotero、信息茧房、算法推荐、认知偏差、批判性思维。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 44,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-information-literacy-l-5",
       "mod-information-literacy-l-6"
     ],
     "tags": [
-      "信息检索",
-      "信息素养",
-      "资料整理",
-      "事实核查",
-      "论文阅读",
-      "研究能力",
+      "学术诚信",
       "引用规范",
-      "调研报告"
+      "文献管理",
+      "Zotero",
+      "信息茧房",
+      "算法推荐",
+      "认知偏差",
+      "批判性思维"
     ]
   }
 ]
